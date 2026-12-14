@@ -105,4 +105,6 @@ console.log(resultadoQ5Desconto)
 
 // Questão 6 #######################################
 
+/*
 function calcularSubtotal(preco, quantidade)
+*/
