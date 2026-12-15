@@ -467,7 +467,7 @@ function calcularFrete(subtotal) {
     return 0;
 }
 
-function calcularTotal(preco,quantidade) {
+function calcularTotal(preco, quantidade) {
     const subtotal = calcularSubtotal(preco, quantidade);
     const frete = calcularFrete(subtotal);
     return subtotal + frete;
@@ -476,11 +476,166 @@ function calcularTotal(preco,quantidade) {
 console.log(calcularTotal(30, 2));
 console.log(calcularTotal(99, 1));
 console.log(calcularTotal(50, 2));
-console.log(calcularTotal(199,1));
+console.log(calcularTotal(199, 1));
 
 
 console.log("\n\n\n");
 //07 Conversão e classificação de temperatura
+
+function converterTemperatura(celcius) {
+    return celcius * 1.8 + 32;
+}
+
+function classificarTemperatura(celcius) {
+    if (celcius < 15) {
+        return "Frio";
+    }
+    if (celcius <= 25) {
+        return "Agradavel";
+    }
+    return "Quente";
+}
+
+function exibirTemperatura(celcius) {
+    const fahrenheit = converterTemperatura(celcius);
+    const classificacao = classificarTemperatura(celcius);
+    return celcius + " °C = " + fahrenheit + " °F - " + classificacao;
+}
+
+
+console.log(exibirTemperatura(0));
+console.log(exibirTemperatura(14));
+console.log(exibirTemperatura(20));
+console.log(exibirTemperatura(-10));
+
+
+console.log("\n\n\n");
+//08 Simulação de login
+
+const usuario_cadastrado = "admin";
+const senha_cadastrada = "123456";
+
+function verificarUsuario(usuario) {
+    return usuario === usuario_cadastrado;
+}
+
+function verificarSenha(senha) {
+    return senha === senha_cadastrada;
+}
+
+function realizarLogin(usuario, senha) {
+    if (!verificarUsuario(usuario)) {
+        return "Usuário não encontrado";
+    }
+    if (!verificarSenha(senha)) {
+        return "Senha incorreta";
+    }
+    return "Login realizado com sucesso";
+}
+
+console.log(realizarLogin("admin", "123456"));
+console.log(realizarLogin("admin", "000"));
+console.log(realizarLogin("user", "123456"));
+
+
+console.log("\n\n\n");
+//09 Pedido de uma hamburgueria
+
+function calcularHamburguer(quantidade) {
+    return quantidade * 25;
+}
+
+function calcularBebida(quantidade) {
+    return quantidade * 7;
+}
+
+function calcularEntrega(entrega) {
+    if (entrega) {
+        return 10;
+    }
+    return 0;
+}
+
+
+function finalizarPedido(qtdHumburguer, qtdBebida, entrega) {
+    const hamburguers = calcularHamburguer(qtdHumburguer);
+    const bebidas = calcularBebida(qtdBebida);
+    const taxaEntrega = calcularEntrega(entrega);
+    return hamburguers + bebidas + taxaEntrega;
+
+}
+
+console.log(finalizarPedido(2, 2, true));
+console.log(finalizarPedido(2, 2, false));
+console.log(finalizarPedido(1, 0, true));
+console.log(finalizarPedido(0, 3, true));
+
+
+console.log("\n\n\n");
+//10 Resumo de uma venda
+
+function calcularSubtotal(preco, quantidade) {
+    return preco * quantidade;
+}
+
+function calcularDesconto(subtotal) {
+    if (desconto < 200) {
+        return 0;
+    }
+    if (subtotal < 500) {
+        return subtotal * 0.1;
+    }
+    return subtotal * 0.2;
+}
+
+function calcularFrete(valorComDesconto) {
+    if (valorComDesconto < 300) {
+        return 25;
+    }
+    return 0;
+}
+
+function calcularValorFinal(preco, quantidade) {
+    const subtotal = calcularSubtotal(preco, quantidade);
+    const desconto = calcularDesconto(subtotal);
+    const valorComDesconto = subtotal - desconto;
+    const frete = calcularFrete(valorComDesconto);
+    return valorComDesconto + frete;
+}
+
+function gerarResumo(cliente, preco, quantidade) {
+    const subtotal = calcularSubtotal(preco, quantidade);
+    const desconto = calcularDesconto(subtotal);
+    const frete = calcularFrete(subtotal - desconto);
+    const total = calcularValorFinal(preco, quantidade);
+
+return ("Cliente:" + cliente + "\n" +
+    "Quantidade:" + quantidade + "\n" +
+    "Preço unitário: R$" + preco + "\n" +
+    "Subtotal:" + subtotal + "\n" +
+    "Desconto:" + desconto + "\n" +
+    "Frete:" + frete + "\n" +
+    "Total a pagar: R$" + total
+)
+
+}
+
+console.log(calcularValorFinal(50, 2));
+console.log(calcularValorFinal(199, 1));
+console.log(calcularValorFinal(100, 2));
+console.log(calcularValorFinal(100, 3));
+console.log(calcularValorFinal(100, 4));
+console.log(calcularValorFinal(100, 5));
+
+
+
+
+
+
+
+
+
+
 
 
 
