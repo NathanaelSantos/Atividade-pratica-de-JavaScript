@@ -1,0 +1,76 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "editor.quickSuggestions": {
+      "other": "off",
+      "comments": "off",
+      "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.inlineSuggest.enabled": false,
+    "editor.tabCompletion": "off",
+    "editor.snippetSuggestions": "none",
+    "editor.wordBasedSuggestions": "off",
+    "editor.parameterHints.enabled": false,
+    "editor.autoClosingBrackets": "never",
+    "editor.autoClosingQuotes": "never",
+    "editor.linkedEditing": false,
+    "html.autoClosingTags": false,
+    "html.autoCreateQuotes": false,
+    "emmet.showExpandedAbbreviation": "never",
+    "emmet.triggerExpansionOnTab": false,
+    "chat.disableAIFeatures": true,
+    "[html]": {
+      "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+      },
+      "editor.suggestOnTriggerCharacters": false,
+      "editor.inlineSuggest.enabled": false,
+      "editor.tabCompletion": "off",
+      "editor.snippetSuggestions": "none",
+      "editor.wordBasedSuggestions": "off",
+      "editor.parameterHints.enabled": false,
+      "editor.autoClosingBrackets": "never",
+      "editor.autoClosingQuotes": "never",
+      "editor.linkedEditing": false
+    },
+    "[css]": {
+      "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+      },
+      "editor.suggestOnTriggerCharacters": false,
+      "editor.inlineSuggest.enabled": false,
+      "editor.tabCompletion": "off",
+      "editor.snippetSuggestions": "none",
+      "editor.wordBasedSuggestions": "off",
+      "editor.parameterHints.enabled": false,
+      "editor.autoClosingBrackets": "never",
+      "editor.autoClosingQuotes": "never",
+      "editor.linkedEditing": false
+    },
+    "[javascript]": {
+      "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+      },
+      "editor.suggestOnTriggerCharacters": false,
+      "editor.inlineSuggest.enabled": false,
+      "editor.tabCompletion": "off",
+      "editor.snippetSuggestions": "none",
+      "editor.wordBasedSuggestions": "off",
+      "editor.parameterHints.enabled": false,
+      "editor.autoClosingBrackets": "never",
+      "editor.autoClosingQuotes": "never",
+      "editor.linkedEditing": false
+    }
+  }
+}
